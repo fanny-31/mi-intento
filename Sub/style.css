@@ -1,0 +1,82 @@
+/* ================= PALETA DE COLORES ================= */
+
+/* Navbar */
+.navbar {
+  background-color: #4d9daf !important;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #fee9b0 !important;
+}
+.navbar .btn-outline-light {
+  border-color: #fee9b0;
+  color: #fee9b0;
+}
+.navbar .btn-outline-light:hover {
+  background-color: #fee9b0;
+  color: #4d9daf;
+}
+
+/* Botones principales */
+.btn-primary {
+  background-color: #4d9daf;
+  border-color: #4d9daf;
+}
+.btn-primary:hover {
+  background-color: #3b7f90;
+  border-color: #3b7f90;
+}
+/* Acordeón */
+.accordion-button {
+  background-color: #fee9b0;
+  color: #4d9daf;
+}
+.accordion-button:not(.collapsed) {
+  background-color: #4d9daf;
+  color: #fee9b0;
+}
+
+/* Modal */
+.modal-content {
+  border: 2px solid #4d9daf;
+}
+
+/* Collapse */
+.card-body {
+  background-color: #fee9b0;
+  color: #4d9daf;
+}
+
+/* Footer */
+footer {
+  background-color: #4d9daf;
+  color: #fee9b0;
+}
+
+/* Offcanvas */
+.offcanvas {
+  background-color: #fee9b0;
+  color: #4d9daf;
+}
+.offcanvas .btn-primary {
+  background-color: #4d9daf;
+  color: #fee9b0;
+}
+
+.responsive-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns:1fr; 
+}
+
+@media (min-width: 768px) {
+  .responsive-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .responsive-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
